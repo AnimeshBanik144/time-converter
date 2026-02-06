@@ -1,0 +1,7 @@
+{
+  "name": "Time Keeper",
+  "description": "A smart timezone converter with AI-powered location search and scheduling insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
