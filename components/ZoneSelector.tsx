@@ -111,7 +111,7 @@ const ZoneSelector: React.FC<ZoneSelectorProps> = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+    <div className="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
       <div className="bg-gray-900 border border-gray-700 w-full max-w-md h-[80vh] rounded-2xl flex flex-col shadow-2xl">
         
         {/* Header */}
